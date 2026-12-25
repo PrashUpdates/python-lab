@@ -5,14 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Projects-Growing-8E75B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning-By%20Building-4EAA25?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/PRs-Welcome-blue?style=flat-square" />
+  <a href="#-projects"><img src="https://img.shields.io/badge/🚀_Projects-8E75B2?style=for-the-badge" /></a>
+  <a href="#%EF%B8%8F-getting-started"><img src="https://img.shields.io/badge/⚙️_Get_Started-4EAA25?style=for-the-badge" /></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python_3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/📄_License-555555?style=for-the-badge" /></a>
 </p>
 
 
@@ -42,9 +38,9 @@
 
 ## 🚀 Projects
 
-| # | Project | Description | Tech |
-|---|---|---|---|
-| 1 | 🤖 [Gemini Terminal Chatbot](./gemini-terminal-chatbot) | Command-line chatbot that remembers the conversation | Python, Google Gemini API |
+| # | Project | Description | API Key | Open |
+|---|---|---|---|---|
+| 1 | 🤖 Gemini Terminal Chatbot | Terminal chatbot that remembers the conversation | ✅ Gemini | [![Info](https://img.shields.io/badge/Info-8E75B2?style=flat-square)](./gemini-terminal-chatbot/INFO.md) [![Code](https://img.shields.io/badge/Code-3776AB?style=flat-square)](./gemini-terminal-chatbot/chatbot.py) |
 
 > More projects coming soon. ✨
 
@@ -56,7 +52,9 @@
 py-labs/
 ├── gemini-terminal-chatbot/
 │   ├── chatbot.py
-│   └── README.md
+│   └── INFO.md
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -90,9 +88,9 @@ cd py-labs
 cd gemini-terminal-chatbot
 ```
 
-### 3️⃣ Follow that project's README
+### 3️⃣ Read that project's INFO.md
 
-Each project has its own setup steps, libraries and run command.
+Each project folder has an `INFO.md` that says whether an API key is needed, plus setup steps, libraries and the run command.
 
 
 
@@ -111,7 +109,7 @@ api_key = os.getenv("GEMINI_API_KEY")
 ## ➕ Adding a New Project
 
 1. Create a new folder with a clear name, such as `my-new-project`
-2. Add your code and a `README.md` inside it
+2. Add your code and an `INFO.md` inside it (mention whether an API key is needed)
 3. Add one row to the **Projects** table above
 4. Commit and push
 
