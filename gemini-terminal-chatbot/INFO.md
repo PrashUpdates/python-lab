@@ -3,10 +3,12 @@
 <p align="center"><strong>A simple terminal chatbot powered by Google Gemini.</strong></p>
 
 <p align="center">
-  <a href="../README.md"><img src="https://img.shields.io/badge/⬅_Back_to_py--labs-333333?style=for-the-badge" /></a>
-  <a href="./chatbot.py"><img src="https://img.shields.io/badge/View_Code-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a href="https://aistudio.google.com/api-keys"><img src="https://img.shields.io/badge/Get_API_Key-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Back-python--lab-64748B?style=flat&labelColor=0d1117&logo=github&logoColor=white" alt="Back to python-lab" height="28" /></a>
+  <a href="./chatbot.py"><img src="https://img.shields.io/badge/Code-chatbot.py-3B82F6?style=flat&labelColor=0d1117&logo=python&logoColor=white" alt="View code" height="28" /></a>
+  <a href="https://aistudio.google.com/api-keys"><img src="https://img.shields.io/badge/API_Key-Get-8B5CF6?style=flat&labelColor=0d1117&logo=googlegemini&logoColor=white" alt="Get API key" height="28" /></a>
 </p>
+
+---
 
 ## 📌 Project Info
 
