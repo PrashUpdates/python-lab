@@ -9,6 +9,10 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Read-64748B?style=flat&labelColor=0d1117&logo=readthedocs&logoColor=white" alt="License" height="28" /></a>
 </p>
 
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,git,github,vscode" alt="Python, Git, GitHub, VS Code" /></a>
+</p>
+
 ---
 
 ## 🚀 Projects
@@ -23,36 +27,6 @@
     <td>🤖 <b>Gemini Terminal Chatbot</b></td>
     <td align="center">✅ Gemini</td>
     <td align="center"><a href="./gemini-terminal-chatbot/INFO.md">Info</a> • <a href="./gemini-terminal-chatbot/chatbot.py">Code</a></td>
-  </tr>
-</table>
-
-## 🛠️ Tech Stack
-
-<table width="100%">
-  <tr>
-    <th>Technology</th>
-    <th>Purpose</th>
-    <th>Website</th>
-  </tr>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=python" width="20" /> <b>Python</b></td>
-    <td>Language</td>
-    <td align="center"><a href="https://www.python.org">Visit</a></td>
-  </tr>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=git" width="20" /> <b>Git</b></td>
-    <td>Versioning</td>
-    <td align="center"><a href="https://git-scm.com">Visit</a></td>
-  </tr>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=github" width="20" /> <b>GitHub</b></td>
-    <td>Hosting</td>
-    <td align="center"><a href="https://github.com">Visit</a></td>
-  </tr>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=vscode" width="20" /> <b>VS&nbsp;Code</b></td>
-    <td>Editor</td>
-    <td align="center"><a href="https://code.visualstudio.com">Visit</a></td>
   </tr>
 </table>
 
