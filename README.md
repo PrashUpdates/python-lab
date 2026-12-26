@@ -26,7 +26,7 @@
   <tr>
     <td>🤖 <b>Gemini Terminal Chatbot</b></td>
     <td align="center">✅ Gemini</td>
-    <td align="center"><a href="./gemini-terminal-chatbot/INFO.md">Info</a> • <a href="./gemini-terminal-chatbot/chatbot.py">Code</a></td>
+    <td align="center"><a href="./gemini-terminal-chatbot"><img src="https://img.shields.io/badge/Open-Project-8B5CF6?style=flat&labelColor=0d1117&logo=github&logoColor=white" alt="Open project" height="24" /></a></td>
   </tr>
 </table>
 
